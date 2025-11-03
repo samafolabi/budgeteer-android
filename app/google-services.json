@@ -1,0 +1,40 @@
+{
+  "project_info": {
+    "project_number": "7445585146",
+    "firebase_url": "https://pgi-projects.firebaseio.com",
+    "project_id": "pgi-projects",
+    "storage_bucket": "pgi-projects.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:7445585146:android:8aef8f33c27182f2c0fd43",
+        "android_client_info": {
+          "package_name": "com.imperialmediallc.budgeteer"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "7445585146-2mvut5n5qqb161gl65lje80pgf90vruj.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBvz1bjJH4ejh0xUFcxbfSJTL4yObC7hoU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "7445585146-2mvut5n5qqb161gl65lje80pgf90vruj.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

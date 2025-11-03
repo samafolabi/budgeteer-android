@@ -1,0 +1,31 @@
+<resources>
+    <string name="app_name">Budgeteer</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="email_login">Email Address</string>
+    <string name="password_login">Password</string>
+    <string name="login_button">Log In</string>
+    <string name="logout_button">Log Out</string>
+    <string name="signup_button">Sign Up</string>
+    <string name="guest_button">Guest</string>
+    <string name="budgeteer_logo_gif_description">Budgeteer Logo GIF</string>
+    <string name="forgot_password">Forgot Password?</string>
+    <string name="confirm_pass">Confirm Password</string>
+    <string name="full_name">Full Name</string>
+    <string name="password_mismatch">Passwords do not match</string>
+
+    <!-- Headers -->
+    <string name="login_h">LOGIN</string>
+    <string name="signup_h">SIGN UP</string>
+    <string name="logsign_h">LOGIN/SIGN UP</string>
+
+    <string name="create_budg">CREATE BUDGET</string>
+    <string name="my_budg">MY BUDGETS</string>
+
+    <string name="usage_blurb">Upload files which you want to use or start a new budget</string>
+    <string name="budget_list_default">Budget</string>
+
+    <string name="income">Income</string>
+    <string name="expenses">Expenses</string>
+    <string name="net">Net</string>
+    <string name="calculate">Calculate</string>
+</resources>
